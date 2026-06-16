@@ -1,5 +1,5 @@
 # Banking Management System
-n: Java  console based Banking Management System demonstrating OOP concepts and banking operations .
+Java  console based Banking Management System demonstrating OOP concepts and banking operations .
 
 
 ## Features
