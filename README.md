@@ -11,6 +11,7 @@ n: Java  console based Banking Management System demonstrating OOP concepts and 
 -Provides Transaction history 
 - User pin validation
 -Handles multiple account using hashmap
+-Extended Saving Account and Current account 
 
 
 ## Technologies Used
